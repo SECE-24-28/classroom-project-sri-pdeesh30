@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Order Food</title>
+<style>
+body { font-family: Arial; padding:20px; background:#fff; }
+form { width: 300px; }
+input, select, button { width:100%; padding:8px; margin-top:8px; }
+button { background:#c0392b; color:white; border:none; cursor:pointer; }
+</style>
+</head>
+<body>
+  <h2>Place Your Order</h2>
+  <form>
+       <label>Customer Name</label>
+          <input type="text" name="name">
+       <label>Select Dish</label>
+
+        <select name="dish">
+
+          <option>Margherita Pizza</option>
+
+          <option>Veg Burger</option>
+
+          <option>Pasta Alfredo</option>
+
+        </select>
+
+
+        <label>Quantity</label>
+           <input type="number" min="1" value="1">
+
+
+           <button type="submit">Submit Order</button>
+           <button type="reset" style="background:#7f8c8d;">Reset</button>
+    </form>
+</body>
+</html>
