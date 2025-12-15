@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks</title>
+
+    <style>
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Global Styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        /* Navbar Styling */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgb(40, 145, 60);
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        nav .menu {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 40px;
+            min-height: 90vh;
+        }
+
+        #home {
+            background-color: rgb(229, 214, 235);
+        }
+
+        #menu {
+            background-color: rgb(193, 169, 169);
+        }
+
+        #cold {
+            background-color: rgb(202, 207, 214);
+        }
+
+        #about {
+            background-color: rgb(207, 228, 187);
+        }
+
+        /* Table Styling */
+        table {
+            border-collapse: collapse;
+            width: 70%;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: rgb(100, 100, 100);
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="menu">
+        <a href="#home">HOME</a>
+        <a href="#menu">MENU</a>
+        <a href="#cold">COLD DRINKS</a>
+        <a href="#about">ABOUT</a>
+    </div>
+</nav>
+
+<!-- HOME SECTION -->
+<section id="home">
+    <h1>Welcome to Starbucks</h1>
+    <p>
+        Coffee is one of the most popular beverages in the world...
+        <!-- (Keep your long paragraph here) -->
+    </p>
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu">
+    <h1>HOT COFFEE MENU</h1>
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Description</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>Espresso</td>
+            <td>Strong, rich espresso shot</td>
+            <td>$100</td>
+        </tr>
+
+        <tr>
+            <td>Cappuccino</td>
+            <td>Espresso with steamed milk foam</td>
+            <td>$80</td>
+        </tr>
+
+        <tr>
+            <td>Latte</td>
+            <td>Espresso with steamed milk</td>
+            <td>$80</td>
+        </tr>
+    </table>
+</section>
+
+<!-- COLD DRINKS SECTION -->
+<section id="cold">
+    <h1>COLD DRINKS & BAKERY</h1>
+
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Description</th>
+            <th>Price</th>
+        </tr>
+
+        <tr>
+            <td>Iced Americano</td>
+            <td>Espresso over cold water and ice</td>
+            <td>$100</td>
+        </tr>
+
+        <tr>
+            <td>Cold Brew</td>
+            <td>Slow-brewed smooth cold coffee</td>
+            <td>$80</td>
+        </tr>
+
+        <tr>
+            <td>Chocolate Muffin</td>
+            <td>Freshly baked daily</td>
+            <td>$160</td>
+        </tr>
+    </table>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h1>ABOUT US</h1>
+    <p>
+        Welcome to Starbucks, where we are passionate about crafting the perfect cup of coffee...
+        <!-- (Keep your long paragraph here) -->
+    </p>
+</section>
+
+</body>
+</html>

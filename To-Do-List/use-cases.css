@@ -1,0 +1,31 @@
+body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0,0,0,0.5)),  url("landing-page.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#use-case{
+    display: flex;
+    flex-direction: column;
+    padding-left: 45%;
+    padding-top: 2%;
+    gap: 50px;
+    flex-wrap: column wrap;
+}
+button{
+    border-radius: 5px;
+    border-color: rgba(2, 2, 2, 0.963);
+    height: 70px;
+    width: 200px;
+    background: transparent;
+}
+
+button a{
+    position: relative;
+    text-decoration: none;
+    color: rgb(244, 244, 188);
+    font-size: large;
+    font-weight: 500;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
